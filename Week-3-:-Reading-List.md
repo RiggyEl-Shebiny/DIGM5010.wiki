@@ -16,11 +16,27 @@ You can find my reading list (Zotero library) [here!](https://www.zotero.org/gro
   > - are we talking about AI education as in teaching the AI, or teaching AI programming and thought processes to humans?
 
 ***
-Final Idea:
+Requirements: 
 - needs to be narrow, very specific 
 - clear scope 
 - find out what people are saying is impossible to do and try doing it 
 - what will the world need or look for 10-20 years from now, what is something that can be world-changing??
+
+***
+Final Idea:
+
+>>> Field of agents, where each agent has a neural network (dictated by genetic code) that controls aspects of their behaviour and awareness of other agents around them. When agents "meet" or "connect", they exchange a random piece of their genetic codes, that may or may not alter their neural network and therefore, alter their behaviour.
+
+- network will be analyzed as an Information Network. 
+
+***
+
+Topics/Keywords to Research:
+
+> > 1. Machine Learning and AI 
+> > 2. Synthetic Information Networks 
+> > 3. AI communities and Machine Learning 
+> > 4. how to make output from JS (agent information and network information in general) input for python (network analysis code language)
 
 ***
 
