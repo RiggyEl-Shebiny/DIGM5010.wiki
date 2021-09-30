@@ -40,4 +40,16 @@ Topics/Keywords to Research:
 
 ***
 
+Steps overview:
 
+>>- create agents with a simple genetic code and simple neural network that controls behaviour and spatial awareness (of environment and other agents).
+
+>>- build a community of 300-500 agents 
+
+>>- have something keeping track of all the agents (and their properties) in the system
+
+>>- have all the info being outputted at regular intervals to be read and analyzed by the analysis software
+
+***
+
+ 
