@@ -41,6 +41,9 @@ Topics/Keywords to Research:
 ***
 
 Steps overview:
+###### more specific steps will be added as the project progresses...
+
+
 
 >>- create agents with a simple genetic code and simple neural network that controls behaviour and spatial awareness (of environment and other agents).
 
@@ -52,4 +55,12 @@ Steps overview:
 
 ***
 
- 
+Rules Overview:
+###### more specific rules will be added as the project progresses...
+
+
+
+>>- Agents have to be within a specified range from another agent to "connect" and exchange Genetic code
+>>- Agent A has to be at least 30% genetically similar to Agent B to be able to exchange code
+>>- The piece of genetic code that will be exchanged will be chosen randomly 
+
