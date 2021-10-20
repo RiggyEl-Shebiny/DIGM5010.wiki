@@ -32,11 +32,15 @@ model (ii) we want to provide a mechanism to dynamically retrain the
 algorithms.
 
 - Introduction
+>...we apply user modeling techniques which exploits a combination of predefined rules with machine learning techniques [5].
 
+[First explanation in the article for what user modeling is... from what I understand it is another name for user-centered design] <-- to check later
 
+>>In this paper we present a combination of a multiagent approach [8] and machine learning techniques [9] in order to achieve two main goals: (i) let administrators add new machine learning attributes dynamically in the user model, and (ii), an autonomous retrain of the algorithms.
 
 - A Multiagent Adaptive Module in a Web-Based Collaborative Environment
-
+-- using aLF (a web-based collab environment) to support LCs]
+>It dynamically constructs pages from the data stored in the database [which consists of contents to be presented, user personal data and user interaction data]
 
 - User Modeling Subsystem: An Efficient Response for Any Learning Task from the Dynamic Combination of Several Classifiers
 
