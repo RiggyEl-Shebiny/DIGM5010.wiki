@@ -11,8 +11,49 @@ link to Zotero library: https://www.zotero.org/groups/4442052/digm5010_eecs5414_
 
 // link to better way of searching for neighbours --> https://gameprogrammingpatterns.com/spatial-partition.html
 
+***
+
+1) A Multiagent Approach to Obtain Open and Flexible User Models in Adaptive Learning Communities by Felix Hernandez, Elena Gaudioso, and Jesus G. Boticario
+excerpt from User Modeling, 2003 (book)
+// link: https://link-springer-com.ezproxy.library.yorku.ca/chapter/10.1007%2F3-540-44963-9_27
+
+Abstract:
+>Nowadays, many user-modeling systems are applied to webbased adaptive systems. The large number of very different users using
+these systems make user model construction difficult. The solution is to
+use machine learning techniques that dynamically update the models by
+monitoring user behavior. However, the design of machine learning tasks
+for user modeling is static. This poses a problem in adaptive learning environments based on virtual communities. Each virtual community has
+its own administrators, and each administrator may prefer to include
+some more information on the user model. Another problem in the application of machine learning techniques for user model construction is
+the need to retrain the machine learning algorithms when new user interaction data become available. To face these problems, in this paper
+we present a multiagent adaptive module set in an adaptive learning
+collaborative environment. Our goal is two fold: (i) we want each administrator to be able to define new machine learning attributes in the user
+model (ii) we want to provide a mechanism to dynamically retrain the
+algorithms.
+
+- Introduction
+
+
+
+- A Multiagent Adaptive Module in a Web-Based Collaborative Environment
+
+
+- User Modeling Subsystem: An Efficient Response for Any Learning Task from the Dynamic Combination of Several Classifiers
+
+
+- User Modeling Subsystem: Extension of the Model and Autonomous Retraining of the User Modeling Subsystem
+
+
+
+- Future Work
+
+
+//Article Relevance Rank:
+
+***
 
 21) Telepresence Robots: the Future of Work and Education by Aronin Ponnappan 
+article on linkedIn
 // link: https://www.linkedin.com/pulse/telepresence-robots-future-work-education-aronin-p/
 
 - talks about working remotely through Telepresence Robots that will replace humans in workplaces
@@ -49,4 +90,4 @@ Comments:
 
 [this is a great use of this technology but doesn't apply to every student.]
 
-- Article Relevance Rank: Medium
+//Article Relevance Rank: Medium
