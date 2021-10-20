@@ -72,14 +72,17 @@ subsystem are:
 
 - User Modeling Subsystem: Extension of the Model and Autonomous Retraining of the User Modeling Subsystem
 
- 
+>The information that the administrator has to communicate to the modeling subsystem for each new learning attribute is as follows:
+>>1. The observable, inferred or learnt attributes that will be used as predictive attributes (see section 1) in this new learning task. For example, on adding the new learning attribute chatActivityLevel the administrator must communicate to the subsystem the predictive attributes num-mesgs-chat (number of messages sent to the chat), Num-conx-day (the number of chat connections per day), etc.
+>>2. The labels used afterwards by the trainer agent to create the training examples. For example, in the case of a new attribute chatActivityLevel, we would have to add for some users the labels Low, Medium or High depending on the level of activity in the chat of the corresponding user.
 
-
+>After this information has been brought to the blackboard, the trainer agent will be able to create the training examples necessary for training the learning agents. Thanks to the autonomy of the training agent, the administrator does not have to deal with this task.
 
 - Future Work
+1. improve system response, better algorithms for advisor agents
+2. evaluate usability aspects 
 
-
-//Article Relevance Rank:
+//Article Relevance Rank: low (for current project, but has potential of becoming more relevant if the system needs agents that learn new things on their own 
 
 ***
 
