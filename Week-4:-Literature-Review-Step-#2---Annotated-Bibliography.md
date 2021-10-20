@@ -39,10 +39,19 @@ algorithms.
 >>In this paper we present a combination of a multiagent approach [8] and machine learning techniques [9] in order to achieve two main goals: (i) let administrators add new machine learning attributes dynamically in the user model, and (ii), an autonomous retrain of the algorithms.
 
 - A Multiagent Adaptive Module in a Web-Based Collaborative Environment
--- using aLF (a web-based collab environment) to support LCs]
+
+[using aLF (a web-based collab environment) to support LCs]
+
 >It dynamically constructs pages from the data stored in the database [which consists of contents to be presented, user personal data and user interaction data]
 
+[multiagent architecture --> where an "an agent called User Model Agent is in charge of the user model" --> " a subset of agents called _User Modeling Subsystem_ are in charge of the machine learning part of the user model"]
+
+>... a blackboard. This blackboard is implemented as a set of tables in the system database.
+
+[blackboard as in something like eClass?]
+
 - User Modeling Subsystem: An Efficient Response for Any Learning Task from the Dynamic Combination of Several Classifiers
+
 
 
 - User Modeling Subsystem: Extension of the Model and Autonomous Retraining of the User Modeling Subsystem
