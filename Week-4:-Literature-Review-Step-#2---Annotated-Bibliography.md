@@ -52,7 +52,23 @@ algorithms.
 
 - User Modeling Subsystem: An Efficient Response for Any Learning Task from the Dynamic Combination of Several Classifiers
 
+User Modeling Subsystem consists of: (extracted and summarized from text)
 
+--> Learning Agents: count: several; function: inherent machine learning algorithm. takes each classifier from every agent and responds to the classification tasks;
+
+--> Advisor Agent: count 1; function: responding out User Modeling Subsystem, combing all responses from learning agents, propose a combination of responses from a reinforcement algorithm based on the number of current responses given by the learning agents
+
+--> Trainer Agent: count:1; function: creates training examples, asks learning agents to construct new classifiers, decides with advisor agents the best moment to retrain the learning agent from new UI data
+
+>The stages that correspond to the steps after a request to the user modeling
+subsystem are:
+>>(1) the advisor agent receives an external request that consists of solving the value of one of the learning attributes, 
+
+>>(2) the advisor agent processes the external request to obtain the value of the predictive attributes corresponding to the learning task in question (which depends on the learning attribute being queried) and it transmits the processing result to all the learning agents, 
+
+>>(3) the learning agents respond to the advisor agent using their pre-learnt classifiers, 
+
+>>(4) the advisor agent considers all the responses using its reinforcement table and finally responds to the external request.
 
 - User Modeling Subsystem: Extension of the Model and Autonomous Retraining of the User Modeling Subsystem
 
