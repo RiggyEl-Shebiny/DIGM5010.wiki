@@ -124,8 +124,11 @@ Abstract: Artificial neural nets (ANNs) are massively parallel systems with larg
 
 ***
 .
+
 .
+
 .
+
 21) Telepresence Robots: the Future of Work and Education by Aronin Ponnappan 
 article on linkedIn
 // link: https://www.linkedin.com/pulse/telepresence-robots-future-work-education-aronin-p/
