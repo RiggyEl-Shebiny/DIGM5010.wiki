@@ -97,26 +97,28 @@ benchmark problems in machine learning and ANN’s, such as the parity problem, 
 //Article Relevance Rank:
 
 ***
-3)
+3) A Survey on Deep Learning for Localization and Mapping: Towards the Age of Spatial Machine Intelligence
 // link: https://arxiv.org/abs/2006.12567
 
-Abstract:
+Abstract: Deep learning based localization and mapping has recently attracted significant attention. Instead of creating hand-designed algorithms through exploitation of physical models or geometric theories, deep learning based solutions provide an alternative to solve the problem in a data-driven way. Benefiting from ever-increasing volumes of data and computational power, these methods are fast evolving into a new area that offers accurate and robust systems to track motion and estimate scenes and their structure for real-world applications. In this work, we provide a comprehensive survey, and propose a new taxonomy for localization and mapping using deep learning. We also discuss the limitations of current
+models, and indicate possible future directions. A wide range of topics are covered, from learning odometry estimation, mapping, to global localization and simultaneous localization and mapping (SLAM). We revisit the problem of perceiving self-motion and scene understanding with on-board sensors, and show how to solve it by integrating these modules into a prospective spatial machine intelligence system (SMIS). It
+is our hope that this work can connect emerging works from robotics, computer vision and machine learning communities, and serve as a guide for future researchers to apply deep learning to tackle localization and mapping problems.
 
 //Article Relevance Rank:
 
 ***
-4)
+4) Artificial Neural Networks
 // link: https://ieeexplore.ieee.org/abstract/document/8118/authors
 
-Abstract:
+Abstract: Examines the following questions associated with artificial neural networks: why people are interested in artificial neural networks; what artificial neural networks are, from the point of view of electronic circuits, and how they work; how they can be programmed and made to solve particular problems; and whether interesting problems can actually be put on such networks. The author then describes the current state of artificial neural network technology and the resulting challenges to people working on electronic devices.
 
 //Article Relevance Rank:
 
 ***
-5)
+5) Artificial Neural Networks: A Tutorial
 // link: https://ieeexplore.ieee.org/abstract/document/485891
 
-Abstract:
+Abstract: Artificial neural nets (ANNs) are massively parallel systems with large numbers of interconnected simple processors. The article discusses the motivations behind the development of ANNs and describes the basic biological neuron and the artificial computational model. It outlines network architectures and learning processes, and presents some of the most commonly used ANN models. It concludes with character recognition, a successful ANN application.
 
 //Article Relevance Rank:
 
