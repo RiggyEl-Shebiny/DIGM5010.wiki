@@ -12,7 +12,6 @@ link to Zotero library: https://www.zotero.org/groups/4442052/digm5010_eecs5414_
 // link to better way of searching for neighbours --> https://gameprogrammingpatterns.com/spatial-partition.html
 
 ***
-
 1) A Multiagent Approach to Obtain Open and Flexible User Models in Adaptive Learning Communities by Felix Hernandez, Elena Gaudioso, and Jesus G. Boticario
 excerpt from User Modeling, 2003 (book)
 // link: https://link-springer-com.ezproxy.library.yorku.ca/chapter/10.1007%2F3-540-44963-9_27
@@ -85,7 +84,46 @@ subsystem are:
 //Article Relevance Rank: low (for current project, but has potential of becoming more relevant if the system needs agents that learn new things on their own 
 
 ***
+2) A new evolutionary system for evolving artificial neural networks 
+// link: https://ieeexplore.ieee.org/abstract/document/572107/authors
 
+Abstract: 
+> This paper presents a new evolutionary system, i.e., EPNet, for evolving artificial neural networks (ANN’s). The evolutionary algorithm used in EPNet is based on Fogel’s evolutionary programming (EP). Unlike most previous studies on evolving ANN’s, this paper puts its emphasis on evolving ANN’s behaviors. This is one of the primary reasons why EP is adopted. Five mutation operators proposed in EPNet reflect such an emphasis
+on evolving behaviors. Close behavioral links between parents and their offspring are maintained by various mutations, such as partial training and node splitting. EPNet evolves ANN’s architectures and connection weights (including biases) simultaneously in order to reduce the noise in fitness evaluation. The parsimony of evolved ANN’s is encouraged by preferring node/connection deletion to addition. EPNet has been tested on a number of
+benchmark problems in machine learning and ANN’s, such as the parity problem, the medical diagnosis problems (breast cancer, diabetes, heart disease, and thyroid), the Australian credit card assessment problem, and the Mackey–Glass time series prediction problem. The experimental results show that EPNet can produce very compact ANN’s with good generalization ability in comparison with other algorithms.
+
+
+
+//Article Relevance Rank:
+
+***
+3)
+// link: https://arxiv.org/abs/2006.12567
+
+Abstract:
+
+//Article Relevance Rank:
+
+***
+4)
+// link: https://ieeexplore.ieee.org/abstract/document/8118/authors
+
+Abstract:
+
+//Article Relevance Rank:
+
+***
+5)
+// link: https://ieeexplore.ieee.org/abstract/document/485891
+
+Abstract:
+
+//Article Relevance Rank:
+
+***
+.
+.
+.
 21) Telepresence Robots: the Future of Work and Education by Aronin Ponnappan 
 article on linkedIn
 // link: https://www.linkedin.com/pulse/telepresence-robots-future-work-education-aronin-p/
