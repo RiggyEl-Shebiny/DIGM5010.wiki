@@ -12,7 +12,9 @@ link to Zotero library: https://www.zotero.org/groups/4442052/digm5010_eecs5414_
 // link to better way of searching for neighbours --> https://gameprogrammingpatterns.com/spatial-partition.html
 ***
 Sister Project That Runs Parallel to this course's project. 
-Proposal Paper link
+
+[Proposal Paper link](https://github.com/RiggyEl-Shebiny/DIGM5010/blob/main/EECS_5415__Project_proposal.pdf)
+
 Synthetic AI Network Analysis: Socially Aware AI Agents - EECS 5414 Information Networks Project Proposal by Raghad El-Shebiny & Farnaz Beidokhtinezhad
 >Abstract
 >>There have been numerous studies on the construction, online analytical processing, and mining of information networks in multiple fields, including social network analysis, data mining, and communication networks given the prevalence of information networks and their broad applications. Also, there has been a growing interest in analyzing information framed as graphs in recent years, owing to their rich expressiveness and natural ability to depict complex relationships. There are many techniques for analyzing and creating static graphs, that cannot evolve and are capable of representing only a single data snapshot. However, in the real world, networks are repetitively altering. The goal of this project is to develop a method for analyzing synthetic weighted, directed, dynamic graphs generated from AI simulations.
