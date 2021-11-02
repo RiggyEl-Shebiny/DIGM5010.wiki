@@ -92,17 +92,17 @@ Abstract:
 on evolving behaviors. Close behavioral links between parents and their offspring are maintained by various mutations, such as partial training and node splitting. EPNet evolves ANN’s architectures and connection weights (including biases) simultaneously in order to reduce the noise in fitness evaluation. The parsimony of evolved ANN’s is encouraged by preferring node/connection deletion to addition. EPNet has been tested on a number of
 benchmark problems in machine learning and ANN’s, such as the parity problem, the medical diagnosis problems (breast cancer, diabetes, heart disease, and thyroid), the Australian credit card assessment problem, and the Mackey–Glass time series prediction problem. The experimental results show that EPNet can produce very compact ANN’s with good generalization ability in comparison with other algorithms.
 
+//annotations done on the downloaded pdf. 
+the article talks about the EPNet structure, how it was built, and evaluating the results. EPNet is basically an adoption of the EP algorithm, with an emphasis on evolving the feedforward ANN's with sigmoid transfer functions.
 
-
-//Article Relevance Rank:
+//Article Relevance Rank: High (EPNET is a great algorithm to adopt into project work in theory or the actual code)
 
 ***
 3) A Survey on Deep Learning for Localization and Mapping: Towards the Age of Spatial Machine Intelligence
 // link: https://arxiv.org/abs/2006.12567
 
 Abstract:
->Deep learning based localization and mapping has recently attracted significant attention. Instead of creating hand-designed algorithms through exploitation of physical models or geometric theories, deep learning based solutions provide an alternative to solve the problem in a data-driven way. Benefiting from ever-increasing volumes of data and computational power, these methods are fast evolving into a new area that offers accurate and robust systems to track motion and estimate scenes and their structure for real-world applications. In this work, we provide a comprehensive survey, and propose a new taxonomy for localization and mapping using deep learning. We also discuss the limitations of current
-models, and indicate possible future directions. A wide range of topics are covered, from learning odometry estimation, mapping, to global localization and simultaneous localization and mapping (SLAM). We revisit the problem of perceiving self-motion and scene understanding with on-board sensors, and show how to solve it by integrating these modules into a prospective spatial machine intelligence system (SMIS). It
+>Deep learning based localization and mapping has recently attracted significant attention. Instead of creating hand-algorithms through exploitation of physical models or geometric theories, deep learning based solutions provide an alternative to solve the problem in a data-driven way. Benefiting from ever-increasing volumes of data and computational power, these methods are fast evolving into a new area that offers accurate and robust systems to track motion and estimate scenes and their structure for real-world applications. In this work, we provide a comprehensive survey, and propose a new taxonomy for localization and mapping using deep learning. We also discuss the limitations of current models, and indicate possible future directions. A wide range of topics are covered, from learning odometry estimation, mapping, to global localization and simultaneous localization and mapping (SLAM). We revisit the problem of perceiving self-motion and scene understanding with on-board sensors, and show how to solve it by integrating these modules into a prospective spatial machine intelligence system (SMIS). It
 is our hope that this work can connect emerging works from robotics, computer vision and machine learning communities, and serve as a guide for future researchers to apply deep learning to tackle localization and mapping problems.
 
 //Article Relevance Rank:
