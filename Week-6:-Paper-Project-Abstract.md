@@ -18,6 +18,7 @@ Sister Project That Runs Parallel to this course's project.
 Synthetic AI Network Analysis: Socially Aware AI Agents - EECS 5414 Information Networks Project Proposal by Raghad El-Shebiny & Farnaz Beidokhtinezhad
 >Abstract
 >>There have been numerous studies on the construction, online analytical processing, and mining of information networks in multiple fields, including social network analysis, data mining, and communication networks given the prevalence of information networks and their broad applications. Also, there has been a growing interest in analyzing information framed as graphs in recent years, owing to their rich expressiveness and natural ability to depict complex relationships. There are many techniques for analyzing and creating static graphs, that cannot evolve and are capable of representing only a single data snapshot. However, in the real world, networks are repetitively altering. The goal of this project is to develop a method for analyzing synthetic weighted, directed, dynamic graphs generated from AI simulations.
+
 >>Keywords: Machine Learning and AI, Synthetic InformationNetworks, AI communities, Machine Learning
 
 ***
@@ -28,6 +29,13 @@ Requirements for DIGM 5010 Project Abstract:
 
  the keywords, 
 
-and at least one conference/festival/other appropriate venue to submit your research or research-creation. 
+and at least one conference/festival/other appropriate venues to submit your research or research-creation. 
 
 ... a good abstract contains a miniature version of the structure of the paper as a whole: it establishes the research area/context, and identifies a gap or opportunity missing from existing literature, which is expressed as a "problem statement"; then it outlines your proposed method or methodology to address/investigate this question, as well as an outline of expected results or the significance of the project."
+
+
+DIGM 5010 Abstract:
+
+Keywords: Machine Learning and AI, Synthetic Information Networks, AI communities, Machine Learning, Artificial Neural Networks, Agent Simulations, Artificial Life. 
+
+venues/conferences/festivals: ALIFE Conference, ICALRAI - International Conference on Artificial Life, Robotics and Artificial Intelligence, ICANN - International Conference for Artificial Neural Networks, ISACA Conference - Information Systems Audit and Control Association Conference, Generative Art International Conference
