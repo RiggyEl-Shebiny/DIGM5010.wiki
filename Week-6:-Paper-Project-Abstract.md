@@ -1,4 +1,4 @@
-Research Topic: Evolving Artificial Neural Networks
+``Research Topic: Evolving Artificial Neural Networks
 
 Project Idea: model an information network using AI theories and study the outcomes. A Large system of Agents whose behaviour, social and spatial awareness are defined by their neural network which is described in their genetic code. When each Agent senses another Agent's presence in its "field of view" they Connect and give them a random part of their DNA (which alters the recipient Agent's DNA and thus its behaviour) and so on. 
 
@@ -19,3 +19,15 @@ Synthetic AI Network Analysis: Socially Aware AI Agents - EECS 5414 Information 
 >Abstract
 >>There have been numerous studies on the construction, online analytical processing, and mining of information networks in multiple fields, including social network analysis, data mining, and communication networks given the prevalence of information networks and their broad applications. Also, there has been a growing interest in analyzing information framed as graphs in recent years, owing to their rich expressiveness and natural ability to depict complex relationships. There are many techniques for analyzing and creating static graphs, that cannot evolve and are capable of representing only a single data snapshot. However, in the real world, networks are repetitively altering. The goal of this project is to develop a method for analyzing synthetic weighted, directed, dynamic graphs generated from AI simulations.
 >>Keywords: Machine Learning and AI, Synthetic InformationNetworks, AI communities, Machine Learning
+
+***
+Requirements for DIGM 5010 Project Abstract:
+"At this stage, the goal is to develop an abstract (300-500 words) that hopefully builds upon your realizations from the literature review and the practice through the course so far. 
+
+...identifying in your abstract
+
+ the keywords, 
+
+and at least one conference/festival/other appropriate venue to submit your research or research-creation. 
+
+... a good abstract contains a miniature version of the structure of the paper as a whole: it establishes the research area/context, and identifies a gap or opportunity missing from existing literature, which is expressed as a "problem statement"; then it outlines your proposed method or methodology to address/investigate this question, as well as an outline of expected results or the significance of the project."
