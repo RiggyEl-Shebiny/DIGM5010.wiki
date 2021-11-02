@@ -1,1 +1,18 @@
-something
+Research Topic: Evolving Artificial Neural Networks
+
+Project Idea: model an information network using AI theories and study the outcomes. A Large system of Agents whose behaviour, social and spatial awareness are defined by their neural network which is described in their genetic code. When each Agent senses another Agent's presence in its "field of view" they Connect and give them a random part of their DNA (which alters the recipient Agent's DNA and thus its behaviour) and so on. 
+
+Project idea continuance: 
+1) can be used as a network model to analyze for EECS 5414 - Information Networks course project
+2) Master's MRP: what if this can be modeled as physical robots and apply it to a project framework for a course assignment or even a capstone project and find a way to turn these little robots into an educational tool (Master's thesis is about finding new ways to apply existing technology, or creating entirely new technology, for teaching in higher education)
+
+
+link to Zotero library: https://www.zotero.org/groups/4442052/digm5010_eecs5414_projectresearch/library
+
+// link to better way of searching for neighbours --> https://gameprogrammingpatterns.com/spatial-partition.html
+***
+Sister Project That Runs Parallel to this course's project. 
+Proposal Paper: 
+Synthetic AI Network Analysis: Socially Aware AI Agents - EECS 5414 Information Networks Project Proposal by Raghad El-Shebiny & Farnaz Beidokhtinezhad
+>Abstract
+>>There have been numerous studies on the construction, on-line analytical processing, and mining of information net-works in multiple fields, including social network analysis,data mining, and communication networks given the preva-lence of information networks and their broad applications.Also, there has been a growing interest in analyzing infor-mation framed as graphs in recent years, owing to their richexpressiveness and natural ability to depict complex relation-ships. There are many techniques for analyzing and creatingstatic graphs, that cannot evolve and are capable of represent-ing only a single data snapshot. However, in the real world,networks are repetitively altering. The goal of this projectis to develop a method for analyzing synthetic weighted,directed, dynamic graphs generated from AI simulations.Keywords:Machine Learning and AI, Synthetic InformationNetworks, AI communities, Machine Learning
