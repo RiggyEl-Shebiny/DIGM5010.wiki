@@ -1,3 +1,5 @@
+//IN PROGRESS
+***
 Research Topic: Education and AI (very broadly right now will become more specific later)
 
 Project Idea: model an information network using AI theories and study the outcomes. A Large system of Agents whose behaviour, social and spatial awareness are defined by their neural network which is described in their genetic code. When each Agent senses another Agent's presence in its "field of view" they Connect and give them a random part of their DNA (which alters the recipient Agent's DNA and thus its behaviour) and so on. 
