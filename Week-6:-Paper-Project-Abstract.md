@@ -37,7 +37,7 @@ and at least one conference/festival/other appropriate venues to submit your res
 ***
 ***
 
-DIGM 5010 Abstract: (300-500 words)
+DIGM 5010 Abstract: (300-500 words) Paper and abstract to be written in the same format as the sister paper (ACM)
 
 - research area/context: 
 
