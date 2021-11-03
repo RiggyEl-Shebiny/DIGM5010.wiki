@@ -45,7 +45,7 @@ Evolving Artificial Neural Networks in Agent Communities
 
 - gap/opportunity missing from existing literature (problem statement): 
 
-a lot of papers talk about ANN's learning by having evaluations run on each individual ANN and then choosing the fittest, based on the evaluation (survival of the fittest methodology) similar to [this](https://ieeexplore.ieee.org/abstract/document/572107/authors) article titled: A new evolutionary system for evolving artificial neural networks. But no articles (that I have come across) talk about the ANN's being connected to agents that exchange a piece of their genotype and having it alter the agent's phenotype (behaviours). 
+a lot of papers talk about ANN's learning by having evaluations run on each individual ANN and then choosing the fittest, based on the evaluation (survival of the fittest methodology) similar to [this](https://ieeexplore.ieee.org/abstract/document/572107/authors) article titled: A new evolutionary system for evolving artificial neural networks from 1997. But no articles (that I have come across) talk about the ANN's being connected to agents that exchange a piece of their genotype and having it alter the agent's phenotype (behaviours). 
 
 - outline of proposed method/methodology to address/investigate: 
 
