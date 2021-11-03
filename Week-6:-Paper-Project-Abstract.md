@@ -37,7 +37,19 @@ and at least one conference/festival/other appropriate venues to submit your res
 
 DIGM 5010 Abstract: (300-500 words)
 
+- research area/context: 
 
+Evolving Artificial Neural Networks 
+
+- gap/opportunity missing from existing literature (problem statement): 
+
+a lot of papers talk about ANN's learning by having evaluations run on each individual ANN and then choosing the fittest, based on the evaluation (survival of the fittest methodology) similar to . 
+
+- outline of proposed method/methodology to address/investigate: 
+
+model an information network using AI theories and study the outcomes. A Large system of Agents whose behaviour, social and spatial awareness are defined by their neural network which is described in their genetic code. When each Agent senses another Agent's presence in its "field of view" they Connect and give them a random part of their DNA (which alters the recipient Agent's DNA and thus its behaviour) and so on. 
+
+- outline of expected result/ significance of the project:
 
 Keywords: Machine Learning and AI, Synthetic Information Networks, AI communities, Machine Learning, Artificial Neural Networks, Agent Simulations, Artificial Life. 
 
