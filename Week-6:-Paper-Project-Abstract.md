@@ -34,22 +34,30 @@ and at least one conference/festival/other appropriate venues to submit your res
 
 ... a good abstract contains a miniature version of the structure of the paper as a whole: it establishes the research area/context, and identifies a gap or opportunity missing from existing literature, which is expressed as a "problem statement"; then it outlines your proposed method or methodology to address/investigate this question, as well as an outline of expected results or the significance of the project."
 
+***
+***
 
 DIGM 5010 Abstract: (300-500 words)
 
 - research area/context: 
 
-Evolving Artificial Neural Networks 
+Evolving Artificial Neural Networks in Agent Communities
 
 - gap/opportunity missing from existing literature (problem statement): 
 
-a lot of papers talk about ANN's learning by having evaluations run on each individual ANN and then choosing the fittest, based on the evaluation (survival of the fittest methodology) similar to . 
+a lot of papers talk about ANN's learning by having evaluations run on each individual ANN and then choosing the fittest, based on the evaluation (survival of the fittest methodology) similar to [this](https://ieeexplore.ieee.org/abstract/document/572107/authors) article titled: A new evolutionary system for evolving artificial neural networks. But no articles (that I have come across) talk about the ANN's being connected to agents that exchange a piece of their genotype and having it alter the agent's phenotype (behaviours). 
 
 - outline of proposed method/methodology to address/investigate: 
 
-model an information network using AI theories and study the outcomes. A Large system of Agents whose behaviour, social and spatial awareness are defined by their neural network which is described in their genetic code. When each Agent senses another Agent's presence in its "field of view" they Connect and give them a random part of their DNA (which alters the recipient Agent's DNA and thus its behaviour) and so on. 
+model an information network using AI theories and study the outcomes. A Large system of Agents whose behaviour, social and spatial awareness are defined by their neural network which is described in their genetic code. When each Agent senses another Agent's presence in its "field of view" they Connect and give them a random part of their DNA (which alters the recipient Agent's DNA and thus its behaviour) and so on. The last step will be to run an analysis on the whole network to evaluate the agents' behaviours and evolution.
 
-- outline of expected result/ significance of the project:
+- outline of expected result/ significance of the project: 
+
+no expectations for results. significance is fairly high in terms of where this can go next as outlined in Project Continuance. 
+
+Project Continuance: 
+1) can be used as a network model to analyze for EECS 5414 - Information Networks course project
+2) Master's MRP: what if this can be modelled as physical robots and apply it to a project framework for a course assignment or even a capstone project and find a way to turn these little robots into an educational tool (Master's thesis is about finding new ways to apply existing technology, or creating entirely new technology, for teaching in higher education)
 
 Keywords: Machine Learning and AI, Synthetic Information Networks, AI communities, Machine Learning, Artificial Neural Networks, Agent Simulations, Artificial Life. 
 
