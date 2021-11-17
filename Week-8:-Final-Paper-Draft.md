@@ -28,7 +28,37 @@ ALIFE Conference, ICALRAI - International Conference on Artificial Life, Robotic
 
 ## Methodology
 
-	[insert steps for everything]
+Originally the plan was to work with NodeJS but upon further analysis, NodeJS was found to be incompatible with the project being created for 2 main reasons. The first is that NodeJS doesn't support "window" functions that are typically associated with web javascript programming and are the basis of a lot of the code created for this project. The second main reason is that the library used (AliceLab 2019 library) was created to work with webJS and didn't seem to be supported by NodeJS. 
+
+Steps Overview:
+
+- Creating agents with a simple genetic code and simple neural network that controls an agents behaviour and spatial awareness (of other agents and the world)
+- Building a community of 300-500 agents
+- keeping track of all the agents and their properties (position, current connections, the total number of connections made, current spacial awareness range) in the network
+
+Single Agent Creation Steps:
+
+- put together an agent that has a genetic code (genotype) that creates a neural network that decided the agent’s behaviour (phenotype)
+- agents move around randomly. Based on their phenotype, the agents can detect other agents around them
+- when an agent detects others who are near enough to be within range (decided based on phenotype), they stop for 3 seconds to "meet" and build a tether that decays over time.
+- when agents meet they exchange a random piece of their genetic code (represents an information exchange) 
+
+Network Creation Steps:
+
+- Once agent 1 is functional and is moving around as intended, scale network up to 5, then 10, agents to make sure all inter-agent interaction is also fully functional when scaling up and debug as needed along the way. 
+- Keep scaling up to 100, then 500, then 1000 agents testing the boundary of how many agents can be supported by the online platform (codepen.io). 
+
+Borrowed Code Fragments:
+
+come from code built in Prof. Graham Wakefield’s course DATT4950/DIGM5950 using the AliceLab library.
+
+- Agents 1: chemotaxis with 2 nostrils - taking environment code fragments.
+- Agents 2: random walk, avoidance and cohesion - taking movement fragments
+- Agents 3: continuation of flocking - taking neighbour detection, tether creation, and advanced movement code fragments.
+- Evolution 2: Breeding Biomorphs - taking genotype, phenotype, and gene exchange (genetic evolution) code fragments.
+- Neuro-Evolution: First Neural Network – and reusable library - taking basic evolving neural network code fragments
+- Neuro-Evolution: Tag Game - taking neighbour inter-action, node deletion, neuro-evolution code fragments
+
 
 ## Evaluation
 
