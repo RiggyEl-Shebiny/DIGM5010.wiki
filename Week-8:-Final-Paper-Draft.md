@@ -47,7 +47,7 @@ Single Agent Creation Steps:
 
 Network Creation Steps:
 
-- Once agent 1 is functional and is moving around as intended, scale network up to 5, then 10, agents to make sure all inter-agent interaction is also fully functional when scaling up and debug as needed along the way. 
+- Once agent 1 is functional and is moving around as intended, scale the network up to 5, then 10, agents to make sure all inter-agent interaction is also fully functional when scaling up and debug as needed along the way. 
 - Keep scaling up to 100, then 500, then 1000 agents testing the boundary of how many agents can be supported by the online platform (codepen.io). 
 
 Borrowed Code Fragments:
