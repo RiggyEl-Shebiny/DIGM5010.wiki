@@ -13,7 +13,7 @@ ALIFE Conference, ICALRAI - International Conference on Artificial Life, Robotic
 
 ## Introduction
 
-	Graphs and networks are a great way to represent agent networks, artificial neural networks (ANN's), and their relationships as they show the connections, weights and interdependencies between the Agents (nodes)
+Graphs and networks are a great way to represent agent networks, artificial neural networks (ANN's), and their relationships as they show the connections, weights and interdependencies between the Agents (nodes). What this project is aiming to create is a way to show how ANN's work and how they could evolve by "learning" from the other agents in their social network, essentially modeling real-life communication and how humans learn and spread information between them (for better or for worse). In this paper, we will be looking at how we can create these agents, how they evolve over time, and how this evolution differs in different iterations after running the simulation multiple times. In doing this we learn a bit more about AI, AI integrated learning (how it can be beneficial, or how it can be diminishing to the student experience), as well as how this can be implemented in courses (in the form of assignments, frameworks, or learning tools). 
 
 ## Problem Definition 
 
