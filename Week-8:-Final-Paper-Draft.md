@@ -13,7 +13,7 @@ ALIFE Conference, ICALRAI - International Conference on Artificial Life, Robotic
 
 ## Introduction
 
-	[insert intro]
+	Graphs and networks are a great way to represent agent networks, artificial neural networks (ANN's), and their relationships as they show the connections, weights and interdependencies between the Agents (nodes)
 
 ## Problem Definition 
 
