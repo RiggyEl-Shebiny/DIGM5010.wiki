@@ -4,14 +4,32 @@ A lot of papers talk about artificial neural networks (ANNs) learning and evolvi
 ###### Keywords: Machine Learning and AI, Synthetic Information Networks, AI communities, Machine Learning, Artificial Neural Networks, Agent Simulations, Artificial Life.
 
 ###### venues/conferences/festivals: ALIFE Conference, ICALRAI - International Conference on Artificial Life, Robotics and Artificial Intelligence, ICANN - International Conference for Artificial Neural Networks, ISACA Conference - Information Systems Audit and Control Association Conference, Generative Art International Conference
+
 ## Introduction
-	Something something
+
+	[insert intro]
+
 ## Problem Definition 
-	Something else something else
+
+	[insert Problem statement]
+
 ## Related Works
-	Bla bla bla 
+
+	- Braitenberg’s book Vehicles is about machines that show emotion and react to outside stimuli [5]
+        - Papert’s Mindstorms talks about "turtle talk" and the beginnings of "turtle graphics" and teaching programming to children [18]
+        - The Infranet installation is "a generative artwork realized through a population of artificial lifeforms with evolutionary neural networks, thriving upon open geospatial data of the infrastructure of the city as their sustenance and canvas" [2]
+        - The Evolving Soft Robots article [6] and video talk about and walk through agent evolution by learning from the previous generation of agents while trying to reach the same goal [3]
+        - A New Evolutionary System for Evolving ArtificialNeural Networks paper talks about building evolving artificial neural networks that learn through an analysis software that gives each network a rating based on the network’s behaviour then compares it with the other networks and chooses the one with the highest rating. [24]
+        - Artificial Neural Networks paper talks about the possibility of having ANNs solve problems that they are given, the current state of artificial neural network technology and the future of ANNs given how societies use technology now. [12]
+
 ## Methodology
-	Steps for everything
+
+	[insert steps for everything]
+
 ## Evaluation
-	Success criteria
+
+	[insert Success criteria]
+
 ## References 
+
+	[insert references]
