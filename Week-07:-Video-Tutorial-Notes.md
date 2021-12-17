@@ -17,3 +17,4 @@ Borrowed code fragments come from DATT4950/DIGM5950 by Graham Wakefield
 - Tag Game <-- neighbour interaction, node deletion, neuro-evolution ([2020 DATT4950/DIGM5950 - week 9 part 2](https://codepen.io/grrrwaaa/pen/VwjEBwR?editors=0011))
 ***
 
+LINK to tutorial: https://youtu.be/MId2D_58uzo
